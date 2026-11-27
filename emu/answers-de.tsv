@@ -1,0 +1,902 @@
+hello	Hallo
+hi	Hi
+hey	Hey
+bye	Tschüss
+goodbye	Tschüss
+thank you	Danke
+thanks	Danke
+please	Bitte
+sorry	Entschuldigung
+welcome	Willkommen
+yes	Ja
+no	Nein
+yeah	Ja
+OK	Okay
+oh	Oh
+name	der Name
+meet	treffen
+introduce	vorstellen
+nice	nett
+fine	gut
+dear	lieb
+family	die Familie
+mother	die Mutter
+father	der Vater
+mum	die Mama
+dad	der Papa
+parent	der Elternteil
+brother	der Bruder
+sister	die Schwester
+son	der Sohn
+daughter	die Tochter
+baby	das Baby
+child	das Kind
+boy	der Junge
+girl	das Mädchen
+man	der Mann
+woman	die Frau
+people	die Leute (Pl.)
+person	die Person
+husband	der Ehemann
+wife	die Ehefrau
+grandmother	die Großmutter
+grandfather	der Großvater
+grandparent	der Großelternteil
+aunt	die Tante
+uncle	der Onkel
+cousin	der Cousin
+friend	der Freund
+boyfriend	der feste Freund
+girlfriend	die feste Freundin
+partner	der Partner
+neighbour	der Nachbar
+teenager	der Teenager
+adult	der Erwachsene
+group	die Gruppe
+member	das Mitglied
+age	das Alter
+birthday	der Geburtstag
+life	das Leben
+married	verheiratet
+young	jung
+born	geboren
+die	sterben
+one	eins
+two	zwei
+three	drei
+four	vier
+five	fünf
+six	sechs
+seven	sieben
+eight	acht
+nine	neun
+ten	zehn
+eleven	elf
+twelve	zwölf
+thirteen	dreizehn
+fourteen	vierzehn
+fifteen	fünfzehn
+sixteen	sechzehn
+seventeen	siebzehn
+eighteen	achtzehn
+nineteen	neunzehn
+twenty	zwanzig
+thirty	dreißig
+forty	vierzig
+fifty	fünfzig
+sixty	sechzig
+seventy	siebzig
+eighty	achtzig
+ninety	neunzig
+hundred	hundert
+thousand	tausend
+million	Million
+first	erste
+second	zweite
+third	dritte
+fourth	vierte
+fifth	fünfte
+number	die Zahl
+half	die Hälfte
+quarter	das Viertel
+part	der Teil
+piece	das Stück
+pair	das Paar
+metre	der Meter
+time	die Zeit
+clock	die Uhr
+o’clock	Uhr
+hour	die Stunde
+minute	die Minute
+second	die Sekunde
+moment	der Moment
+day	der Tag
+week	die Woche
+weekend	das Wochenende
+month	der Monat
+year	das Jahr
+century	das Jahrhundert
+morning	der Morgen
+afternoon	der Nachmittag
+evening	der Abend
+night	die Nacht
+midnight	die Mitternacht
+today	heute
+tomorrow	morgen
+tonight	heute Abend
+yesterday	gestern
+now	jetzt
+soon	bald
+later	später
+then	dann
+ago	vor
+always	immer
+usually	normalerweise
+often	oft
+sometimes	manchmal
+never	nie
+once	einmal
+twice	zweimal
+early	früh
+late	spät
+Monday	der Montag
+Tuesday	der Dienstag
+Wednesday	der Mittwoch
+Thursday	der Donnerstag
+Friday	der Freitag
+Saturday	der Samstag
+Sunday	der Sonntag
+January	der Januar
+February	der Februar
+March	der März
+April	der April
+May	der Mai
+June	der Juni
+July	der Juli
+August	der August
+September	der September
+October	der Oktober
+November	der November
+December	der Dezember
+spring	der Frühling
+summer	der Sommer
+autumn	der Herbst
+winter	der Winter
+date	das Datum
+beginning	der Anfang
+end	das Ende
+future	die Zukunft
+past	die Vergangenheit
+present	die Gegenwart
+period	der Zeitraum
+routine	der Alltag
+last	letzte
+next	nächste
+final	letzte
+until	bis
+during	während
+before	vor
+after	nach
+food	das Essen
+apple	der Apfel
+banana	die Banane
+orange	die Orange
+tomato	die Tomate
+potato	die Kartoffel
+carrot	die Karotte
+onion	die Zwiebel
+vegetable	das Gemüse
+fruit	die Frucht
+bread	das Brot
+butter	die Butter
+cheese	der Käse
+egg	das Ei
+milk	die Milch
+meat	das Fleisch
+chicken	das Hähnchen
+fish	der Fisch
+rice	der Reis
+pizza	die Pizza
+sandwich	das Sandwich
+salad	der Salat
+soup	die Suppe
+cake	der Kuchen
+chocolate	die Schokolade
+ice cream	das Eis
+cream	die Sahne
+sugar	der Zucker
+salt	das Salz
+pepper	der Pfeffer
+water	das Wasser
+juice	der Saft
+coffee	der Kaffee
+tea	der Tee
+beer	das Bier
+wine	der Wein
+drink	das Getränk
+breakfast	das Frühstück
+lunch	das Mittagessen
+dinner	das Abendessen
+meal	die Mahlzeit
+menu	die Speisekarte
+order	bestellen
+dish	das Gericht
+cup	die Tasse
+glass	das Glas
+bottle	die Flasche
+diet	die Ernährung
+cooking	das Kochen
+cook	kochen
+eat	essen
+hungry	hungrig
+thirsty	durstig
+delicious	lecker
+travel	reisen
+trip	der Ausflug
+journey	die Reise
+holiday	der Urlaub
+vacation	die Ferien (Pl.)
+tourist	der Tourist
+visitor	der Besucher
+passport	der Reisepass
+ticket	die Fahrkarte
+map	die Karte
+airport	der Flughafen
+plane	das Flugzeug
+flight	der Flug
+fly	fliegen
+train	der Zug
+station	der Bahnhof
+bus	der Bus
+taxi	das Taxi
+car	das Auto
+driver	der Fahrer
+drive	fahren
+bicycle	das Fahrrad
+bike	das Rad
+ride	fahren
+boat	das Boot
+traffic	der Verkehr
+hotel	das Hotel
+country	das Land
+world	die Welt
+kilometre	der Kilometer
+mile	die Meile
+arrive	ankommen
+leave	abfahren
+visit	besuchen
+fast	schnell
+slow	langsam
+city	die Stadt
+town	die Kleinstadt
+village	das Dorf
+capital	die Hauptstadt
+street	die Straße
+road	die Landstraße
+way	der Weg
+place	der Ort
+area	die Gegend
+centre	das Zentrum
+building	das Gebäude
+bank	die Bank
+bar	die Bar
+cafe	das Café
+restaurant	das Restaurant
+cinema	das Kino
+theatre	das Theater
+museum	das Museum
+library	die Bibliothek
+park	der Park
+police	die Polizei
+post	die Post
+north	der Norden
+south	der Süden
+east	der Osten
+west	der Westen
+left	links
+right	rechts
+front	vorne
+here	hier
+there	dort
+far	weit
+near	nah
+next to	neben
+outside	draußen
+up	hoch
+down	runter
+away	weg
+home	das Zuhause
+house	das Haus
+flat	die Wohnung
+apartment	das Apartment
+address	die Adresse
+room	das Zimmer
+bedroom	das Schlafzimmer
+bathroom	das Badezimmer
+kitchen	die Küche
+garden	der Garten
+door	die Tür
+window	das Fenster
+wall	die Wand
+floor	der Boden
+table	der Tisch
+chair	der Stuhl
+bed	das Bett
+bath	die Badewanne
+shower	die Dusche
+toilet	die Toilette
+key	der Schlüssel
+light	das Licht
+box	die Kiste
+upstairs	oben
+downstairs	unten
+live	wohnen
+sleep	schlafen
+wake	aufwachen
+wash	waschen
+clean	sauber
+dirty	schmutzig
+body	der Körper
+head	der Kopf
+face	das Gesicht
+eye	das Auge
+ear	das Ohr
+nose	die Nase
+mouth	der Mund
+tooth	der Zahn
+hair	das Haar
+arm	der Arm
+hand	die Hand
+leg	das Bein
+foot	der Fuß
+back	der Rücken
+health	die Gesundheit
+healthy	gesund
+sick	krank
+doctor	der Arzt
+nurse	der Krankenpfleger
+hospital	das Krankenhaus
+fat	dick
+tall	groß
+clothes	die Kleider (Pl.)
+shirt	das Hemd
+T-shirt	das T-Shirt
+trousers	die Hose
+jeans	die Jeans
+dress	das Kleid
+skirt	der Rock
+sweater	der Pullover
+jacket	die Jacke
+coat	der Mantel
+hat	der Hut
+shoe	der Schuh
+boot	der Stiefel
+umbrella	der Regenschirm
+style	der Stil
+wear	tragen
+colour	die Farbe
+red	rot
+blue	blau
+green	grün
+yellow	gelb
+black	schwarz
+white	weiß
+brown	braun
+grey	grau
+pink	rosa
+purple	lila
+blonde	blond
+shop	das Geschäft
+shopping	das Einkaufen
+supermarket	der Supermarkt
+market	der Markt
+customer	der Kunde
+product	das Produkt
+price	der Preis
+cost	kosten
+bill	die Rechnung
+card	die Karte
+bag	die Tasche
+money	das Geld
+cent	der Cent
+euro	der Euro
+dollar	der Dollar
+pound	das Pfund
+buy	kaufen
+sell	verkaufen
+pay	bezahlen
+spend	ausgeben
+cheap	billig
+expensive	teuer
+free	kostenlos
+rich	reich
+poor	arm
+school	die Schule
+class	die Klasse
+classroom	das Klassenzimmer
+teacher	der Lehrer
+student	der Schüler
+lesson	die Unterrichtsstunde
+course	der Kurs
+college	die Hochschule
+university	die Universität
+homework	die Hausaufgaben (Pl.)
+exam	die Prüfung
+test	der Test
+exercise	die Übung
+practice	die Übung
+book	das Buch
+dictionary	das Wörterbuch
+pen	der Kugelschreiber
+pencil	der Bleistift
+paper	das Papier
+desk	der Schreibtisch
+page	die Seite
+note	die Notiz
+list	die Liste
+word	das Wort
+sentence	der Satz
+phrase	der Ausdruck
+paragraph	der Absatz
+text	der Text
+letter	der Brief
+title	der Titel
+topic	das Thema
+subject	das Fach
+language	die Sprache
+spelling	die Rechtschreibung
+reading	das Lesen
+writing	das Schreiben
+reader	der Leser
+question	die Frage
+answer	die Antwort
+example	das Beispiel
+mistake	der Fehler
+meaning	die Bedeutung
+idea	die Idee
+fact	die Tatsache
+opinion	die Meinung
+reason	der Grund
+result	das Ergebnis
+point	der Punkt
+rule	die Regel
+chart	das Diagramm
+line	die Linie
+section	der Abschnitt
+statement	die Aussage
+description	die Beschreibung
+dialogue	der Dialog
+detail	das Detail
+difference	der Unterschied
+conversation	das Gespräch
+advice	der Rat
+article	der Artikel
+science	die Wissenschaft
+history	die Geschichte
+geography	die Erdkunde
+study	lernen
+learn	lernen
+teach	unterrichten
+read	lesen
+write	schreiben
+spell	buchstabieren
+explain	erklären
+repeat	wiederholen
+describe	beschreiben
+compare	vergleichen
+discuss	diskutieren
+ask	fragen
+correct	richtig
+wrong	falsch
+easy	leicht
+difficult	schwierig
+practise	üben
+form	das Formular
+problem	das Problem
+situation	die Situation
+work	arbeiten
+job	der Job
+worker	der Arbeiter
+office	das Büro
+company	die Firma
+business	das Geschäft
+career	die Karriere
+meeting	die Besprechung
+interview	das Vorstellungsgespräch
+project	das Projekt
+plan	der Plan
+report	der Bericht
+skill	die Fähigkeit
+success	der Erfolg
+artist	der Künstler
+writer	der Schriftsteller
+scientist	der Wissenschaftler
+farmer	der Bauer
+waiter	der Kellner
+model	das Model
+design	das Design
+busy	beschäftigt
+hobby	das Hobby
+fun	der Spaß
+party	die Party
+festival	das Festival
+event	die Veranstaltung
+game	das Spiel
+play	spielen
+player	der Spieler
+team	die Mannschaft
+match	das Spiel
+win	gewinnen
+sport	der Sport
+football	der Fußball
+tennis	das Tennis
+swimming	das Schwimmen
+swim	schwimmen
+ball	der Ball
+gym	das Fitnessstudio
+pool	das Schwimmbad
+music	die Musik
+song	das Lied
+sing	singen
+singer	der Sänger
+band	die Band
+concert	das Konzert
+guitar	die Gitarre
+piano	das Klavier
+dance	tanzen
+dancer	der Tänzer
+dancing	das Tanzen
+film	der Film
+movie	der Film
+actor	der Schauspieler
+actress	die Schauspielerin
+action	die Handlung
+activity	die Aktivität
+story	die Geschichte
+art	die Kunst
+painting	das Gemälde
+paint	malen
+draw	zeichnen
+picture	das Bild
+culture	die Kultur
+interest	das Interesse
+relax	sich entspannen
+enjoy	genießen
+sound	der Klang
+club	der Verein
+animal	das Tier
+dog	der Hund
+cat	die Katze
+bird	der Vogel
+horse	das Pferd
+cow	die Kuh
+pig	das Schwein
+sheep	das Schaf
+lion	der Löwe
+elephant	der Elefant
+snake	die Schlange
+mouse	die Maus
+farm	der Bauernhof
+tree	der Baum
+flower	die Blume
+plant	die Pflanze
+grow	wachsen
+sea	das Meer
+beach	der Strand
+river	der Fluss
+mountain	der Berg
+island	die Insel
+land	das Land
+fire	das Feuer
+ice	das Eis
+air	die Luft
+sun	die Sonne
+star	der Stern
+space	der Weltraum
+weather	das Wetter
+rain	der Regen
+snow	der Schnee
+sunny	sonnig
+hot	heiß
+cold	kalt
+warm	warm
+natural	natürlich
+phone	das Handy
+telephone	das Telefon
+computer	der Computer
+internet	das Internet
+website	die Webseite
+online	online
+email	die E-Mail
+message	die Nachricht
+blog	der Blog
+video	das Video
+photo	das Foto
+photograph	die Fotografie
+camera	die Kamera
+TV	der Fernseher
+television	das Fernsehen
+radio	das Radio
+news	die Nachrichten (Pl.)
+newspaper	die Zeitung
+magazine	die Zeitschrift
+programme	die Sendung
+information	die Information
+machine	die Maschine
+call	anrufen
+send	schicken
+feeling	das Gefühl
+feel	fühlen
+happy	glücklich
+sad	traurig
+angry	wütend
+afraid	ängstlich
+bored	gelangweilt
+boring	langweilig
+tired	müde
+excited	aufgeregt
+exciting	spannend
+interested	interessiert
+interesting	interessant
+love	lieben
+like	mögen
+hate	hassen
+hope	hoffen
+prefer	vorziehen
+laugh	lachen
+funny	lustig
+favourite	Lieblings-
+wonderful	wunderbar
+amazing	erstaunlich
+fantastic	fantastisch
+great	toll
+terrible	schrecklich
+cool	cool
+big	groß
+small	klein
+little	klein
+large	groß
+long	lang
+short	kurz
+high	hoch
+old	alt
+new	neu
+good	gut
+bad	schlecht
+better	besser
+best	beste
+beautiful	schön
+pretty	hübsch
+strong	stark
+hard	hart
+full	voll
+open	offen
+quick	schnell
+quiet	ruhig
+dark	dunkel
+dangerous	gefährlich
+important	wichtig
+special	besonders
+famous	berühmt
+popular	beliebt
+friendly	freundlich
+modern	modern
+perfect	perfekt
+real	echt
+true	wahr
+false	falsch
+same	gleich
+different	anders
+similar	ähnlich
+opposite	gegenüber
+possible	möglich
+sure	sicher
+ready	bereit
+useful	nützlich
+common	häufig
+local	örtlich
+main	Haupt-
+personal	persönlich
+positive	positiv
+negative	negativ
+complete	vollständig
+extra	zusätzlich
+only	einzige
+other	andere
+own	eigene
+thing	das Ding
+object	der Gegenstand
+kind	die Art
+type	der Typ
+be	sein
+have	haben
+do	machen
+go	gehen
+come	kommen
+get	bekommen
+make	machen
+take	nehmen
+give	geben
+put	legen
+see	sehen
+look	schauen
+watch	anschauen
+listen	zuhören
+hear	hören
+say	sagen
+tell	erzählen
+talk	reden
+speak	sprechen
+know	wissen
+think	denken
+understand	verstehen
+remember	sich erinnern
+forget	vergessen
+want	wollen
+need	brauchen
+use	benutzen
+help	helfen
+try	versuchen
+start	starten
+begin	beginnen
+finish	beenden
+stop	aufhören
+wait	warten
+stay	bleiben
+keep	behalten
+walk	gehen
+run	rennen
+sit	sitzen
+stand	stehen
+close	schließen
+turn	drehen
+move	bewegen
+bring	bringen
+carry	tragen
+find	finden
+lose	verlieren
+show	zeigen
+share	teilen
+change	ändern
+check	prüfen
+choose	wählen
+decide	entscheiden
+guess	raten
+imagine	sich vorstellen
+believe	glauben
+agree	zustimmen
+mean	bedeuten
+add	hinzufügen
+fill	füllen
+cut	schneiden
+break	brechen
+build	bauen
+create	erschaffen
+follow	folgen
+join	beitreten
+include	einschließen
+improve	verbessern
+happen	passieren
+become	werden
+let	lassen
+lie	liegen
+miss	vermissen
+fall	fallen
+climb	klettern
+return	zurückkehren
+prepare	vorbereiten
+a	ein, eine
+an	ein, eine
+the	der, die, das
+this	dies
+that	das
+my	mein
+your	dein
+his	sein
+her	ihr
+its	sein
+our	unser
+their	ihr
+I	ich
+you	du
+he	er
+she	sie
+it	es
+we	wir
+they	sie
+me	mich
+him	ihn
+us	uns
+them	sie
+yourself	dich selbst
+and	und
+or	oder
+but	aber
+because	weil
+if	wenn
+than	als
+so	also
+not	nicht
+very	sehr
+too	zu
+also	auch
+really	wirklich
+quite	ziemlich
+just	nur
+still	noch
+even	sogar
+again	wieder
+together	zusammen
+maybe	vielleicht
+probably	wahrscheinlich
+however	jedoch
+well	gut
+else	sonst
+ever	jemals
+quickly	schnell
+what	was
+who	wer
+which	welche
+where	wo
+when	wann
+why	warum
+how	wie
+in	in
+on	auf
+at	an
+to	zu
+from	von
+of	von
+with	mit
+without	ohne
+for	für
+about	über
+by	von
+as	als
+like	wie
+into	in … hinein
+through	durch
+across	über
+around	um … herum
+over	über
+under	unter
+above	oberhalb
+below	unterhalb
+behind	hinter
+between	zwischen
+because of	wegen
+off	aus
+out	hinaus
+all	alle
+some	einige
+any	irgendein
+many	viele
+much	viel
+more	mehr
+most	meiste
+few	wenige
+enough	genug
+every	jeder
+each	jeder
+both	beide
+another	noch ein
+lot	eine Menge
+someone	jemand
+somebody	jemand
+something	etwas
+anyone	irgendjemand
+anything	irgendetwas
+everyone	jeder
+everybody	alle
+everything	alles
+no one	niemand
+nobody	niemand
+nothing	nichts
+can	können
+cannot	nicht können
+could	könnte
+will	werden
+would	würde
+should	sollte
+must	müssen
+have to	müssen
